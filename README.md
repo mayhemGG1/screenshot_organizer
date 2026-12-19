@@ -120,6 +120,7 @@ screenshot_organizer/
 ├── screenshot_organizer.py   # the script
 ├── config.toml               # sorting rules
 ├── requirements.txt
+├── .gitignore
 └── README.md
 ```
 
