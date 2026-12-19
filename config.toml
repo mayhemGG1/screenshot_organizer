@@ -1,0 +1,28 @@
+[[rules]]
+class = "brave-browser"
+title = "claude"
+folder = "Browser"
+prefix = "Claude"
+
+
+[[rules]]
+class = "brave-browser"
+title = "eolymp"
+folder = "Browser"
+prefix = "Eolymp"
+
+[[rules]]
+class = "com.ayugram.desktop"
+folder = "Messenger"
+prefix = "Ayugram"
+
+[[rules]]
+class = "brave-browser"
+title = "– Клас"
+folder = "Browser"
+prefix = "Classroom"
+
+[[rules]]
+class = "foot"
+folder = "Terminal"
+prefix = "Foot"
